@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fire Auth System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo-area">
+      <span class="flame">🔥</span>
+      <h1>Fire Auth</h1>
+    </div>
+    <nav class="nav-buttons">
+      <button id="loginBtn">Login</button>
+      <button id="registerBtn">Register</button>
+    </nav>
+  </header>
+  <main class="hero-section">
+    <h2>Bienvenido a Fire Auth System</h2>
+    <p>La forma más segura y moderna de gestionar tu acceso.<br>Explora una experiencia de autenticación profesional, dinámica y creativa.</p>
+    <div id="basketball-game">
+      <div class="score-board">Puntos: <span id="score">0</span></div>
+      <div class="basket-hoop">
+        <div class="hoop"></div>
+        <div class="net"></div>
+      </div>
+      <div class="basket-ball" id="basket-ball"></div>
+      <div class="game-over" id="game-over" style="display:none;">Game Over<br><button id="restart-btn">Reiniciar</button></div>
+    </div>
+    <div class="hero-animation"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro | Fire Auth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo-area">
+      <span class="flame">🔥</span>
+      <h1>Fire Auth</h1>
+    </div>
+  </header>
+  <main class="hero-section">
+    <h2>Crear Cuenta</h2>
+    <form class="auth-form" autocomplete="on">
+      <label for="register-name">Nombre</label>
+      <input type="text" id="register-name" name="name" required placeholder="Tu nombre">
+      <label for="register-email">Correo electrónico</label>
+      <input type="email" id="register-email" name="email" required placeholder="ejemplo@correo.com">
+      <label for="register-password">Contraseña</label>
+      <input type="password" id="register-password" name="password" required minlength="6" placeholder="Crea una contraseña">
+      <button type="submit">Registrarse</button>
+    </form>
+    <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a></p>
+    <button onclick="window.location.href='index.html'" class="back-home">Volver a Home</button>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>
